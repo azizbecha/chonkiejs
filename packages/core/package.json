@@ -22,7 +22,7 @@
   },
   "scripts": {
     "clean": "rimraf dist",
-    "build": "npm run clean && tsdown",
+    "build": "pnpm run clean && tsdown",
     "test": "vitest run"
   },
   "files": [
